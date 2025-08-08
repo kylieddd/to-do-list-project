@@ -8,6 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
+    @State private var showNewTask = false
     var body: some View {
         
         VStack{
@@ -19,20 +20,25 @@ struct ContentView: View {
                 
                 Spacer()//creates space from edges
                 
-                Button {//button
-
+                Button {
+                    withAnimation {
+                        showNewTask = true}
                 } label: {
+                        Text("+")
                     
-                    Text("+")
                         .fontWeight(.bold)
-                    
-                }//label/button end
+                }
 
+                        .fontWeight(.bold)
+    
             }//HStack end
             
             .padding()
            Spacer()
         }//vstack end
+        if showNewTask {
+            NewToDoView()
+        }
     }//body end
 }//content view end
 #Preview {

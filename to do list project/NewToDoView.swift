@@ -20,10 +20,15 @@ struct NewToDoView: View {
             Toggle(isOn: /*@START_MENU_TOKEN@*//*@PLACEHOLDER=Is On@*/.constant(true)/*@END_MENU_TOKEN@*/) {
                 Text("Is it important?")
                     .fontWeight(.bold)
-                
-                
-                
-            }//toggle end
+                }//toggle end
+            
+            Button {
+
+            } label: {
+                Text("Save")
+                    .fontWeight(.bold)
+            }
+            
         }//vstack end
         .padding()
     }//body end
